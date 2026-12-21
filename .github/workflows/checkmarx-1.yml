@@ -41,7 +41,7 @@ jobs:
           cx_client_secret: ${{ secrets.CX_CLIENT_SECRET }}
           cx_tenant: ${{ secrets.CX_TENANT }}
           project_name: repro-project
-          additional_params: --report-format sarif --output-path .
+          additional_params: --report-format sarif --output-path . --debug --project-tags repro:403 --project-groups <your-group>
       
       - name: Fix SARIF severity levels
         run: |
