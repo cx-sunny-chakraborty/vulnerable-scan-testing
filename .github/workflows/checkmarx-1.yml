@@ -40,7 +40,7 @@ jobs:
           cx_client_id: ${{ secrets.CX_CLIENT_ID }}
           cx_client_secret: ${{ secrets.CX_CLIENT_SECRET }}
           cx_tenant: ${{ secrets.CX_TENANT }}
-          project_name: vulnerable-code-github-actions 
+          project_name: repro-project
           additional_params: --report-format sarif --output-path .
       
       - name: Fix SARIF severity levels
