@@ -42,7 +42,7 @@ jobs:
           cx_tenant: ${{ secrets.CX_TENANT }}
           project_name: repro-project
           global_params: --debug
-          scan_params: --scan-types sast --project-tags repro:403
+          scan_params: --scan-types sast --project-tags repro:403 --tags build:test --project-groups TestGroup
       - name: Fix SARIF severity levels
         run: |
           chmod 644 cx_result.sarif
