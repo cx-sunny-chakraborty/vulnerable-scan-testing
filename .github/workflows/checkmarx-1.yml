@@ -46,7 +46,7 @@ jobs:
           cx_tenant: ${{ secrets.CX_TENANT }}
           project_name: repro-project
           global_params: --debug
-          scan_params: --scan-types sast --project-tags repro:403 --tags build:test --project-groups TestGroup --output-name cx_result --output-path .
+          scan_params: --scan-types sast --project-tags repro:403 --tags build:test --project-groups TestGroup --output-name cx_result --output-path /home/runner/work/vulnerable-scan-testing/vulnerable-scan-testing
       - name: Print the files in the current folder
         run: |
           pwd
