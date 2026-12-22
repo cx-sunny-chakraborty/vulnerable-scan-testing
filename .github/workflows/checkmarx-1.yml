@@ -32,6 +32,10 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+
+      - name: Current Working Directory
+        run: |
+          pwd
       
       - name: Checkmarx One scan
         uses: checkmarx/ast-github-action@2.3.49
@@ -45,6 +49,7 @@ jobs:
           scan_params: --scan-types sast --project-tags repro:403 --tags build:test --project-groups TestGroup --output-name cx_result --output-path .
       - name: Print the files in the current folder
         run: |
+          pwd
           ls -al
       - name: Fix SARIF severity levels
         run: |
