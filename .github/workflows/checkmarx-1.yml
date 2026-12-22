@@ -43,6 +43,9 @@ jobs:
           project_name: repro-project
           global_params: --debug
           scan_params: --scan-types sast --project-tags repro:403 --tags build:test --project-groups TestGroup
+      - name: Print the files in the current folder
+        run: |
+          ls -al
       - name: Fix SARIF severity levels
         run: |
           chmod 644 cx_result.sarif
